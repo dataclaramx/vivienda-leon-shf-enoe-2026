@@ -1,0 +1,34 @@
+== 1) SHF, León, todas las viviendas
+ anio    prom      q25       q50     q75    n
+ 2020 1094185 440000.0  672712.1 1284403 2414
+ 2021 1249325 475000.0  761196.0 1569334 3119
+ 2022 1352085 509460.3  806339.5 1694836 2674
+ 2023 1411611 580158.4  855360.0 1646075 2887
+ 2024 1620249 650000.0 1050289.2 2018366 2983
+ 2025 1662436 749877.7 1200000.0 2075210 3088
+ 2026 1795352 856000.0 1230380.0 2101158 1970
+Cambio Q50 2T-2020 a 2T-2026: 82.9 %
+  tipo     q50    prom
+ Usada 1221624 1711240
+ Nueva 1230380 1869200
+
+== 2) ENOE 2T-2026, ciudad León
+registros: 4955 · ocupados expandidos: 937387
+sin ingreso o no especificado: 41.4 %
+mediana ingreso mensual: 10320.00
+
+== 3) Años de sueldo típico
+q25 856000.00 -> 6.91 años
+q50 1230380.00 -> 9.94 años
+q75 2101158.17 -> 16.97 años
+prom 1795351.57 -> 14.50 años
+Usada Q50 -> 9.86 años
+Nueva Q50 -> 9.94 años
+
+== 4) INPC nacional (Banxico CP155), promedio abril-junio
+2T-2020 106.2200 (6 quincenas) · 2T-2026 145.4963 (6 quincenas)
+In sprintf("2T-2020 %.4f (%d quincenas) \302\267 2T-2026 %.4f (%d quincenas)\n",  :
+Inflación: 36.98 % · Vivienda real: 33.5 % · $921457 de 2020 en pesos de 2026
+
+== 5) Salario mínimo 2026 (DOF 9-dic-2025)
+mensual 9582.47 · años 10.70
